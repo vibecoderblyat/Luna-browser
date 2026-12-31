@@ -1,0 +1,7 @@
+@media (prefers-color-scheme:dark){
+ body:not([class*="Wallpaper"]){background:radial-gradient(ellipse at 50% 15%,#30284e,transparent 58%),linear-gradient(145deg,#141629,#0e1221) fixed!important}
+ .search-wrapper .search-handoff-button{border-radius:24px!important;background-color:#25283e!important;box-shadow:0 0 0 1px #9992d451,0 12px 35px #0b0c1a55!important}
+ .top-site-outer .tile{border-radius:19px!important;background-color:#2b2e49!important}
+}
+.logo-and-wordmark .logo{background-image:url("chrome://branding/content/about-logo.png")!important;background-size:contain!important}
+.logo-and-wordmark .wordmark{background-image:url("chrome://branding/content/firefox-wordmark.svg")!important}

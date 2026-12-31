@@ -1,0 +1,10 @@
+user_pref("browser.startup.page", 3);
+user_pref("browser.newtabpage.activity-stream.showSponsored", false);
+user_pref("browser.newtabpage.activity-stream.showSponsoredTopSites", false);
+user_pref("browser.toolbars.bookmarks.visibility", "never");
+user_pref("browser.aboutwelcome.enabled", false);
+user_pref("browser.theme.content-theme", 0);
+user_pref("extensions.activeThemeID", "firefox-compact-dark@mozilla.org");
+user_pref("browser.shell.checkDefaultBrowser",false);
+user_pref("extensions.installDistroAddons",true);
+user_pref("browser.newtabpage.activity-stream.feeds.section.topstories",false);

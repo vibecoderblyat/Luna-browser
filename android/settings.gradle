@@ -1,0 +1,7 @@
+pluginManagement { repositories { google { content { includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'androidx.*'; includeGroupByRegex 'com[.]google[.]testing.*' } }; mavenCentral() } }
+dependencyResolutionManagement { repositories {
+ google { content { includeGroupByRegex 'androidx.*'; includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'com[.]google[.]android.*'; includeGroupByRegex 'com[.]google[.]firebase.*' } }
+ maven { url='https://maven.mozilla.org/maven2/'; content { includeGroupByRegex 'org[.]mozilla.*' } }
+ mavenCentral()
+} }
+rootProject.name='Luna'
