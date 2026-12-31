@@ -1,0 +1,36 @@
+:root{--luna-accent:#bca7ff;--luna-radius:16px;--luna-height:40px}
+#luna-button{list-style-image:url("chrome://branding/content/icon32.png");margin-inline:5px!important;cursor:pointer;align-items:center}
+#luna-button .toolbarbutton-icon{width:26px!important;height:26px!important;padding:0!important}
+#luna-button .toolbarbutton-text{display:flex!important;font-size:15px;font-weight:700;letter-spacing:1px;padding:0 6px!important}
+#luna-panel{--panel-background:#17192b;--panel-padding:0;--panel-border-radius:20px;--panel-color:#faf9ff}
+#luna-box{box-sizing:border-box;display:flex;flex-direction:column;width:365px;padding:20px;background:#17192b;color:#f6f5ff;font:14px "Segoe UI",sans-serif;max-height:80vh;overflow:auto}
+#luna-box button{appearance:none;box-sizing:border-box;min-width:0;margin:0;cursor:pointer;font:inherit;color:inherit;background:#282c43;border:0;border-radius:10px;padding:9px}
+.luna-heading{font-size:25px;font-weight:700;padding-left:40px;background:url("chrome://branding/content/icon32.png") no-repeat left center;background-size:32px}
+.luna-label{color:#c0c5de;margin:16px 0 8px;font-size:12px}
+.luna-line{display:flex;gap:8px;margin-bottom:6px}
+.luna-line button{flex:1}
+#luna-box .luna-style[aria-pressed=true],#luna-box .luna-more{background:var(--luna-accent);color:#17192b;font-weight:600}
+#luna-box .luna-color{height:25px;margin-bottom:8px}
+.luna-color[aria-pressed=true]{outline:2px solid white;outline-offset:2px}
+#luna-box .luna-toggle{display:flex;align-items:center;justify-content:space-between;text-align:left;background:transparent;padding:10px 0;font-size:13px}
+.luna-toggle::after{content:"";width:32px;height:18px;border-radius:20px;background:radial-gradient(circle at 9px center,#fff 6px,transparent 7px),#464b65}
+.luna-toggle[aria-pressed=true]::after{background:radial-gradient(circle at 23px center,#141429 6px,transparent 7px),var(--luna-accent)}
+#luna-box button:hover{filter:brightness(1.16);text-decoration:underline}
+#luna-box .luna-more{margin-top:12px}
+#TabsToolbar{--tab-min-height:var(--luna-height)!important;--tab-border-radius:var(--luna-radius)!important}
+.tab-background{border-radius:var(--luna-radius)!important}
+.tab-background[selected]{box-shadow:inset 0 -3px var(--luna-accent)!important}
+#urlbar-background{border-radius:var(--luna-radius)!important}
+#urlbar[focused] #urlbar-background{outline-color:var(--luna-accent)!important}
+:root[luna-focus] .tabbrowser-tab:not([selected]):not(:hover) .tab-close-button{display:none!important}
+:root[luna-narrow]:not([sidebar-expand-on-hover]) #tabbrowser-tabs:not([orient=vertical]) .tabbrowser-tab:not([pinned]){max-width:155px!important}
+#luna-button{border:0!important;background:transparent!important;border-radius:12px!important;padding:4px!important}
+#luna-button:hover,#luna-button[open]{background:color-mix(in srgb,var(--luna-accent) 20%,transparent)!important}
+#luna-box>*{flex-shrink:0}
+#luna-box .luna-nav{margin-top:14px}
+#luna-box .luna-nav button{flex:auto;font-size:13px}
+#luna-box .luna-page[hidden]{display:none!important}
+#luna-box .luna-page button.luna-toggle,#luna-box .luna-page button.luna-more{width:100%}
+#luna-box button:disabled{opacity:.5;cursor:default}
+#luna-box .luna-note{font-size:13px;color:#c7cbe1;line-height:1.45;white-space:normal;margin:12px 0 0}
+#luna-box .luna-line button{white-space:nowrap;padding-inline:5px}
