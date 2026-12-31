@@ -15,7 +15,7 @@
 
 ## Скачать
 
-[Скачать для Windows x64](https://github.com/vibecoderblyat/Luna-browser/releases/tag/v3.1.1)
+https://github.com/vibecoderblyat/Luna-browser/releases/tag/v3.1.1
 
 ## Установка
 
