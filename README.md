@@ -1,2 +1,36 @@
-# Luna-browser
-- A customizable privacy-focused browser based on Firefox Gecko, with Rust-powered features and built-in uBlock Origin.
+# 🌙 Luna Browser
+
+Браузер на основе Firefox Gecko с собственными
+настройками и компонентами на Rust.
+
+## Возможности
+
+- Собственный интерфейс Luna
+- Предустановленный uBlock Origin
+- Экономия оперативной памяти
+- Автоматический сон вкладок
+- Защита от трекеров
+- Настройки приватности
+- Настраиваемое оформление
+
+## Скачать
+
+[Скачать для Windows x64](https://github.com/vibecoderblyat/Luna-browser/releases/tag/v3.1.1)
+
+## Установка
+
+1. Скачайте ZIP-архив.
+2. Распакуйте его.
+3. Запустите Luna.exe.
+
+## Статус
+
+Экспериментальная версия 3.1.1.
+
+## Лицензии
+
+- Firefox — MPL 2.0
+- uBlock Origin — GPL 3.0
+- Модификации Luna — MPL 2.0
+
+Luna является независимым проектом.
